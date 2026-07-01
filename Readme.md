@@ -1,5 +1,5 @@
 # Personal Portfolio 🔥
-> https://rajaprerak.github.io/
+> https://Prach8.github.io/
 
 :star: Star me on GitHub — it helps!
 
@@ -10,7 +10,7 @@
 
 ### Website Preview
 #### Home Page
-<img src="website_images/HomePage.gif" width="900">
+<img src="website_images/HomePage.png" width="900">
 
 
 #### About Page
